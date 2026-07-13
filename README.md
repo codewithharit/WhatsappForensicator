@@ -57,7 +57,7 @@ Forensicator is built for you.
 | Feature | Description |
 |---------|-------------|
 | 📱 **ADB Extraction** | Extract WhatsApp databases via USB or wireless TCP/IP connection |
-| 🔄 **Non-Root Extraction** | Recover WhatsApp data **without root** using the legacy backup method |
+| 🔄 **Non-Root Extraction** | Recover WhatsApp data **without root** using the legacy backup method *(supported on Android up to version 13)* |
 | 🔓 **Database Decryption** | Decrypt **crypt12, crypt14 and crypt15** WhatsApp databases |
 | 💬 **Chat Viewer** | WhatsApp Desktop-style message viewer with search & filters |
 | 📞 **Call Analysis** | Analyze WhatsApp call history with detailed statistics |
@@ -90,6 +90,7 @@ flowchart LR
 **Step by step:**
 1. **Connect** the Android device over USB or wirelessly (TCP/IP) with USB Debugging enabled.
 2. **Extract** WhatsApp databases — directly on rooted devices, or via the legacy backup method on non-rooted devices.
+   > ⚠️ **Non-root extraction is supported on Android up to version 13.** On Android 14+ the legacy backup method no longer works; use a rooted device for those.
 3. **Decrypt** the `crypt12 / crypt14 / crypt15` database using the matching key file.
 4. **Analyze** the data — read chats, review call logs, run VOIP capture, decrypt media.
 5. **Export** a clean forensic report in TXT, CSV, HTML or JSON.
